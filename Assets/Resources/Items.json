@@ -1,0 +1,56 @@
+{
+  "machineid": "VM-2026-A1",
+  "status": "Active",
+  "products": [
+    {
+      "name": "Energy Drink",
+      "price": "₩1,500",
+      "quantity": "10ea"
+    },
+    {
+      "name": "Multi Vitamin Water",
+      "price": "₩2,000",
+      "quantity": "0ea"
+    },
+    {
+      "name": "Choco Protein Shake",
+      "price": "₩3,500",
+      "quantity": "5ea"
+    },
+    {
+      "name": "Zero Cola",
+      "price": "₩1,200",
+      "quantity": "20ea"
+    },
+    {
+      "name": "Ion Active Water",
+      "price": "₩1,800",
+      "quantity": "15ea"
+    },
+    {
+      "name": "Probiotics Kombucha",
+      "price": "₩2,500",
+      "quantity": "8ea"
+    },
+    {
+      "name": "Cold Brew Black",
+      "price": "₩2,200",
+      "quantity": "30ea"
+    },
+    {
+      "name": "BCAA Amino Water",
+      "price": "₩2,800",
+      "quantity": "12ea"
+    },
+    {
+      "name": "Organic Decaf Green Tea",
+      "price": "₩1,500",
+      "quantity": "0ea"
+    },
+    {
+      "name": "Premium Red Ginseng Extract",
+      "price": "₩5,000",
+      "quantity": "3ea"
+    }
+  ]
+}
